@@ -12,7 +12,7 @@ Get up and running with TexEcon development in 5 minutes.
 
 ```bash
 # Clone the repository
-git clone https://github.com/MarkHazleton/Texecon.git
+git clone https://github.com/MakeBoldSolutions/Texecon.git
 cd Texecon
 
 # Install dependencies
@@ -212,8 +212,8 @@ Lighthouse CI enforces:
 ## Getting Help
 
 1. **[Developer Guide](DEVELOPER_GUIDE.md)** - Complete documentation
-2. **[GitHub Issues](https://github.com/MarkHazleton/Texecon/issues)** - Report problems
-3. **[GitHub Actions](https://github.com/MarkHazleton/Texecon/actions)** - Build status
+2. **[GitHub Issues](https://github.com/MakeBoldSolutions/Texecon/issues)** - Report problems
+3. **[GitHub Actions](https://github.com/MakeBoldSolutions/Texecon/actions)** - Build status
 
 ## Next Steps
 

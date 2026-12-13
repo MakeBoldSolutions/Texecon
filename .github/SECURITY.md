@@ -15,7 +15,7 @@ Please do not open public GitHub issues for potential security vulnerabilities.
 Use one of the following options instead:
 
 1. GitHub private vulnerability reporting:
-   - Open: https://github.com/markhazleton/Texecon/security/advisories/new
+   - Open: https://github.com/MakeBoldSolutions/Texecon/security/advisories/new
 2. If needed, contact the maintainer directly and include:
    - A clear description of the issue
    - Reproduction steps or proof of concept

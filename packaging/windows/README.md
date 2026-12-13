@@ -42,4 +42,4 @@ This test installer is intentionally unsigned. Do not distribute it publicly.
 
 The website download page points to the stable asset URL:
 
-`https://github.com/markhazleton/Texecon/releases/latest/download/CollageStudioSetup.exe`
+`https://github.com/MakeBoldSolutions/Texecon/releases/latest/download/CollageStudioSetup.exe`

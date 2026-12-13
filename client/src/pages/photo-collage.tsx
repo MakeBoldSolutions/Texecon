@@ -1,7 +1,7 @@
 import SEOHead from "@/components/seo-head";
 
 const downloadPath =
-  "https://github.com/markhazleton/Texecon/releases/latest/download/CollageStudioSetup.exe";
+  "https://github.com/MakeBoldSolutions/Texecon/releases/latest/download/CollageStudioSetup.exe";
 
 export default function PhotoCollagePage() {
   return (

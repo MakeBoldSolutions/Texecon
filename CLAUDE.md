@@ -30,5 +30,5 @@ Read `.knowledge/governance/constitution.md` before making changes — it define
 To upgrade DevSpark to the latest version, run in chat:
 
 ```
-/devspark Follow the instructions at https://raw.githubusercontent.com/markhazleton/devspark/main/templates/commands/upgrade.md
+/devspark Follow the instructions at https://raw.githubusercontent.com/MakeBoldSolutions/devspark/main/templates/commands/upgrade.md
 ```
