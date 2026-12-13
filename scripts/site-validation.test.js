@@ -230,7 +230,7 @@ describe("validateSite", () => {
   });
 
   it("validates project-pages builds against the base path", () => {
-    const base = "https://markhazleton.github.io/Texecon";
+    const base = "https://makeboldsolutions.github.io/Texecon";
     const dir = makeSite(
       {
         "index.html": page({

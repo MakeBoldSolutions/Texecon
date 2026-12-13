@@ -24,7 +24,7 @@ Complete guide for developers working on the TexEcon project.
 
 ```bash
 # Clone the repository
-git clone https://github.com/MarkHazleton/Texecon.git
+git clone https://github.com/MakeBoldSolutions/Texecon.git
 cd Texecon
 
 # Install dependencies
@@ -332,7 +332,7 @@ git push origin main
 ### Deployment Status
 
 Check deployment status at:
-- GitHub Actions: https://github.com/MarkHazleton/Texecon/actions
+- GitHub Actions: https://github.com/MakeBoldSolutions/Texecon/actions
 - Live site: https://texecon.com
 
 ---
@@ -410,9 +410,9 @@ NODE_ENV=development npm run build
 1. Check the current knowledge documents under `.knowledge/entities/` and
    `.knowledge/governance/`.
 
-2. Search [GitHub Issues](https://github.com/MarkHazleton/Texecon/issues)
+2. Search [GitHub Issues](https://github.com/MakeBoldSolutions/Texecon/issues)
 
-3. Review [GitHub Actions logs](https://github.com/MarkHazleton/Texecon/actions)
+3. Review [GitHub Actions logs](https://github.com/MakeBoldSolutions/Texecon/actions)
 
 ---
 

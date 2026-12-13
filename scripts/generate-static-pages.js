@@ -489,7 +489,7 @@ async function generateStaticPages() {
       `<li>Edit scenes, timing, transitions, captions, and motion.</li>` +
       `<li>Render the finished MP4 and open the output.</li></ol>` +
       `<h2>What you need</h2><p>Windows 10 or 11 on a 64-bit computer, photographs in JPG, JPEG, PNG, or WebP format, and optional audio in MP3, WAV, M4A, AAC, OGG, or FLAC format.</p>` +
-      `<h2>Download for Windows</h2><p><a href="https://github.com/markhazleton/Texecon/releases/latest/download/CollageStudioSetup.exe">Download CollageStudioSetup.exe</a></p>` +
+      `<h2>Download for Windows</h2><p><a href="https://github.com/MakeBoldSolutions/Texecon/releases/latest/download/CollageStudioSetup.exe">Download CollageStudioSetup.exe</a></p>` +
       `<p>Your photos, projects, and renders stay on your computer. No account or media upload is required.</p>` +
       `</main><footer style="background:#1e3a5f;color:#e2e8f0;padding:28px 24px;text-align:center;">TexEcon · Collage Studio</footer></div>`;
     const photoCollageHtml = baseTemplate
