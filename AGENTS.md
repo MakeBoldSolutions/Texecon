@@ -16,7 +16,7 @@
 - SEO is a first-class concern: canonical URLs, JSON-LD, sitemap/robots generation, static HTML route generation, and Lighthouse CI checks are part of the repo workflow.
 
 ## Project Root
-- Repository root: `C:\GitHub\MarkHazleton\Texecon`
+- Repository root: `C:\NUGET\Texecon`
 - Vite app root: `client/`
 - Build output: `target/` (not `dist/`, unless `TARGET_DIR` is overridden)
 

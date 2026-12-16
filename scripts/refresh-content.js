@@ -25,7 +25,7 @@ async function refreshContent() {
   
   try {
     // Try to fetch from the WebSpark API
-    const apiUrl = 'https://web.makeboldspark.com/api/WebCMS/websites/1';
+    const apiUrl = 'https://makeboldspark.com/api/WebCMS/websites/1';
     // The website endpoint is public; send a bearer token only when one is configured.
     const headers = { 'Accept': 'application/json' };
     if (process.env.WEBSPARK_API_TOKEN) {
