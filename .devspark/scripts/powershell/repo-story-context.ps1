@@ -1,5 +1,6 @@
 #!/usr/bin/env pwsh
 # DevSpark - (c) 2026 Make Bold Solutions. Source: https://dev.makeboldspark.com
+#requires -Version 7.0
 # Build repository history context for /devspark.repo-story
 # Usage:
 #   .\repo-story-context.ps1 [-Output <path>] [-Months 12] [-Scope full] [-CompareBaseline YYYY-MM] [-Stdout]
@@ -28,7 +29,7 @@ Generates a history.json file with full-repository historical context:
 - commit-audit metrics (velocity, quality, governance)
 
 Options:
-    -Output <path>           Output JSON path (default: .documentation/repo-story/history.json)
+    -Output <path>           Output JSON path (default: .knowledge/guides/repo-story/history.json)
     -Months <N>              Audit window in months from now (default: 12)
     -Scope <name>            full | velocity | quality | business | team
     -CompareBaseline YYYY-MM Optional baseline month override
