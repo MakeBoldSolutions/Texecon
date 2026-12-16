@@ -168,7 +168,7 @@ target/           # Built application (configurable via TARGET_DIR)
 
 ### Content API
 
-- **Endpoint**: WebSpark CMS API (`https://web.makeboldspark.com/api/WebCMS/websites/1`)
+- **Endpoint**: WebSpark CMS API (`https://makeboldspark.com/api/WebCMS/websites/1`)
 - **Authentication**: None required; a bearer token is sent only when `WEBSPARK_API_TOKEN` is set
 - **Timeout**: 10-second request timeout
 - **Fallback**: Cached content with detailed error reporting
