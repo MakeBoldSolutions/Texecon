@@ -12,7 +12,7 @@ import { fileURLToPath } from 'url';
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 
 async function fetchTexEconContent() {
-  const apiUrl = 'https://web.makeboldspark.com/api/WebCMS/websites/1';
+  const apiUrl = 'https://makeboldspark.com/api/WebCMS/websites/1';
   // The website endpoint is public; send a bearer token only when one is configured.
   const headers = { 'Accept': 'application/json' };
   if (process.env.WEBSPARK_API_TOKEN) {
@@ -345,7 +345,7 @@ function generateContentReport(apiData, processedData, fetchTime) {
     timestamp: new Date().toISOString(),
     fetchTime: fetchTime,
     source: {
-      url: 'https://web.makeboldspark.com/api/WebCMS/websites/1',
+      url: 'https://makeboldspark.com/api/WebCMS/websites/1',
       success: apiData.success,
       totalPages: pages.length
     },
